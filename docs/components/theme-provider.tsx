@@ -13,17 +13,17 @@ const ThemeContext = createContext<{
 });
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  // The blocking script in <head> (docs/lib/theme-init.ts) already applied the
-  // "dark" class before this ever renders — read it back so this state starts
-  // in sync instead of flashing from the "light" SSR default.
-  const [theme, setTheme] = useState<Theme>(() =>
-    typeof document !== "undefined" && document.documentElement.classList.contains("dark") ? "dark" : "light"
-  );
+  // SSR has no document, so the initial state must be deterministic across
+  // server + hydration. The blocking head script (docs/lib/theme-init.ts)
+  // keeps html.dark + CSS tokens correct in the meantime; we sync React state
+  // one tick later to match.
+  const [theme, setTheme] = useState<Theme>("light");
 
   useEffect(() => {
     const stored = localStorage.getItem("aniui-theme") as Theme | null;
+    const fromDom = document.documentElement.classList.contains("dark") ? "dark" : "light";
     const preferred = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    setTheme(stored || preferred);
+    setTheme(stored ?? fromDom ?? preferred);
   }, []);
 
   useEffect(() => {
