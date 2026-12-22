@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { CodeBlock } from "@/components/code-block-server";
+import { CodeBlock } from "@/components/code-block-client";
 
 const rnCode = `import React from "react";
 import { View, ScrollView, Pressable } from "react-native";
