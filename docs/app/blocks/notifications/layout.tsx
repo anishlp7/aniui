@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "NotificationsScreen",
   description: "Grouped notifications list with unread indicators",
   alternates: { canonical: "/blocks/notifications" },
-  openGraph: { title: "NotificationsScreen", description: "Grouped notifications list with unread indicators", url: "https://aniui.dev/blocks/notifications" },
+  openGraph: { title: "NotificationsScreen", description: "Grouped notifications list with unread indicators", url: "https://www.aniui.dev/blocks/notifications" },
   twitter: { title: "NotificationsScreen", description: "Grouped notifications list with unread indicators" },
 };
 

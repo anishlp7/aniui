@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "DrawerNavContent",
   description: "Side drawer with user profile and icon-labeled navigation",
   alternates: { canonical: "/blocks/drawer-nav" },
-  openGraph: { title: "DrawerNavContent", description: "Side drawer with user profile and icon-labeled navigation", url: "https://aniui.dev/blocks/drawer-nav" },
+  openGraph: { title: "DrawerNavContent", description: "Side drawer with user profile and icon-labeled navigation", url: "https://www.aniui.dev/blocks/drawer-nav" },
   twitter: { title: "DrawerNavContent", description: "Side drawer with user profile and icon-labeled navigation" },
 };
 

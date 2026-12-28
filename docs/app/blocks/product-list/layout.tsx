@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "ProductListScreen",
   description: "E-commerce product grid with category filters and wishlist",
   alternates: { canonical: "/blocks/product-list" },
-  openGraph: { title: "ProductListScreen", description: "E-commerce product grid with category filters and wishlist", url: "https://aniui.dev/blocks/product-list" },
+  openGraph: { title: "ProductListScreen", description: "E-commerce product grid with category filters and wishlist", url: "https://www.aniui.dev/blocks/product-list" },
   twitter: { title: "ProductListScreen", description: "E-commerce product grid with category filters and wishlist" },
 };
 

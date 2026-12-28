@@ -29,27 +29,31 @@ export const metadata: Metadata = {
   },
   description: DESCRIPTIONS.site,
   keywords: ["react native", "components", "nativewind", "tailwind", "mobile", "ios", "android", "shadcn", "ui library", "expo", "uniwind", "rn-primitives", "accessible"],
-  authors: [{ name: "Anish", url: "https://aniui.dev" }],
+  authors: [{ name: "Anish", url: "https://www.aniui.dev" }],
   creator: "Anish",
-  metadataBase: new URL("https://aniui.dev"),
+  // Site is served at www.aniui.dev (apex redirects there via 307). Canonical
+  // and all metadata must match the served host or Search Console flags pages
+  // as "Crawled — currently not indexed" because the declared canonical URL
+  // itself redirects.
+  metadataBase: new URL("https://www.aniui.dev"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://aniui.dev",
+    url: "https://www.aniui.dev",
     siteName: "AniUI",
     title: "AniUI — Beautiful React Native Components",
     description: DESCRIPTIONS.og,
-    images: [{ url: "https://aniui.dev/og.png", width: 1200, height: 630, alt: "AniUI — Beautiful React Native Components" }],
+    // Resolved against metadataBase by Next — leave as path so it picks up
+    // the dynamic opengraph-image.tsx route automatically.
   },
   twitter: {
     card: "summary_large_image",
     title: "AniUI — Beautiful React Native Components",
     description: DESCRIPTIONS.og,
     creator: "@anishlp7",
-    images: ["https://aniui.dev/og.png"],
   },
   robots: {
     index: true,

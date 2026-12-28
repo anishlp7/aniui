@@ -34,6 +34,20 @@ const nextConfig: NextConfig = {
     return config;
   },
   transpilePackages: ["react-native-web"],
+  async headers() {
+    // Googlebot fetches /_next/static/* chunks while rendering pages, then
+    // reports each JS/CSS URL as "Crawled - currently not indexed" in Search
+    // Console. Tell crawlers explicitly not to index these build artifacts
+    // (they still get fetched — noindex only affects the index, not crawl).
+    return [
+      {
+        source: "/_next/static/:path*",
+        headers: [
+          { key: "X-Robots-Tag", value: "noindex" },
+        ],
+      },
+    ];
+  },
 };
 
 const withMDX = createMDX();

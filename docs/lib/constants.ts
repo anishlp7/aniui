@@ -6,7 +6,7 @@
 export const SITE = {
   name: "AniUI",
   tagline: "Beautiful React Native components. Copy. Paste. Ship.",
-  url: "https://aniui.dev",
+  url: "https://www.aniui.dev",
   github: "https://github.com/anishlp7/aniui",
   npm: "https://www.npmjs.com/package/@aniui/cli",
   twitter: "@anishlp7",

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 
-const BASE_URL = "https://aniui.dev";
+const BASE_URL = "https://www.aniui.dev";
 
 function listSlugs(dir: string): string[] {
   try {
