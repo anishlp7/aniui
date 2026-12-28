@@ -267,7 +267,7 @@ const releases: Release[] = [
     changes: [
       { type: "fix", text: "CLI: fixed Cannot find module package.json crash when running via npx (compiled path resolution bug)" },
       { type: "fix", text: "CLI: extracted shared getCliPackage() utility to resolve package.json from both source and dist paths" },
-      { type: "fix", text: "SEO: OpenGraph URL fixed from relative './' to absolute 'https://aniui.dev'" },
+      { type: "fix", text: "SEO: OpenGraph URL fixed from relative './' to absolute 'https://www.aniui.dev'" },
       { type: "feat", text: "SEO: OG image and Twitter image configured for rich social sharing previews" },
       { type: "feat", text: "Sitemap: added 22 missing pages (15 blocks + 7 charts) for full search engine coverage" },
       { type: "docs", text: "82 unique SEO descriptions for component pages — 'AniUI Button — pressable with 5 variants...' format" },

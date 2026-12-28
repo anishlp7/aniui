@@ -12,7 +12,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "anthropic-ai", allow: "/" },
       { userAgent: "cohere-ai", allow: "/" },
     ],
-    sitemap: "https://aniui.dev/sitemap.xml",
-    host: "https://aniui.dev",
+    sitemap: "https://www.aniui.dev/sitemap.xml",
+    host: "https://www.aniui.dev",
   };
 }

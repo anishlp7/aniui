@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "BottomTabsScreen",
   description: "Bottom tab navigation bar with active state indicators",
   alternates: { canonical: "/blocks/bottom-tabs" },
-  openGraph: { title: "BottomTabsScreen", description: "Bottom tab navigation bar with active state indicators", url: "https://aniui.dev/blocks/bottom-tabs" },
+  openGraph: { title: "BottomTabsScreen", description: "Bottom tab navigation bar with active state indicators", url: "https://www.aniui.dev/blocks/bottom-tabs" },
   twitter: { title: "BottomTabsScreen", description: "Bottom tab navigation bar with active state indicators" },
 };
 

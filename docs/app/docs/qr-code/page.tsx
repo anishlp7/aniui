@@ -16,7 +16,7 @@ import { AddComponentTabs } from "@/components/package-manager-tabs";
 import { ShowcaseDocPlayground } from "@/components/showcase-doc-playground";
 const usageCode = `import { QrCode } from "@/components/ui/qr-code";
 <QrCode
-  value="https://aniui.dev"
+  value="https://www.aniui.dev"
   label="Show QR Code"
   onCopy={(value) => Clipboard.setStringAsync(value)}
 />`;

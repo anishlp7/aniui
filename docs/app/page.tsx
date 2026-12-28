@@ -90,7 +90,7 @@ const jsonLd = {
   applicationCategory: "DeveloperApplication",
   operatingSystem: "iOS, Android",
   description: `shadcn/ui for React Native. ${COMPONENT_COUNT} accessible components built with Uniwind or NativeWind and TypeScript. Now supports Expo SDK 57.`,
-  url: "https://aniui.dev",
+  url: "https://www.aniui.dev",
   author: { "@type": "Person", name: "Anish" },
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
   aggregateRating: { "@type": "AggregateRating", ratingValue: "5", ratingCount: "1" },
@@ -100,10 +100,10 @@ const sitelinksJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   name: "AniUI",
-  url: "https://aniui.dev",
+  url: "https://www.aniui.dev",
   potentialAction: {
     "@type": "SearchAction",
-    target: { "@type": "EntryPoint", urlTemplate: "https://aniui.dev/docs/{search_term_string}" },
+    target: { "@type": "EntryPoint", urlTemplate: "https://www.aniui.dev/docs/{search_term_string}" },
     "query-input": "required name=search_term_string",
   },
 };

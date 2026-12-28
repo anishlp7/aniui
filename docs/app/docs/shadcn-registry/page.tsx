@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Shadcn-compatible registry",
-  description: "Install any AniUI component with the shadcn CLI: npx shadcn@latest add https://aniui.dev/r/button.json. No AniUI CLI required.",
+  description: "Install any AniUI component with the shadcn CLI: npx shadcn@latest add https://www.aniui.dev/r/button.json. No AniUI CLI required.",
   alternates: { canonical: "/docs/shadcn-registry" },
-  openGraph: { title: "Shadcn-compatible registry", description: "Install any AniUI component with the shadcn CLI: npx shadcn@latest add https://aniui.dev/r/button.json. No AniUI CLI required.", url: "/docs/shadcn-registry" },
-  twitter: { title: "Shadcn-compatible registry", description: "Install any AniUI component with the shadcn CLI: npx shadcn@latest add https://aniui.dev/r/button.json. No AniUI CLI required." },
+  openGraph: { title: "Shadcn-compatible registry", description: "Install any AniUI component with the shadcn CLI: npx shadcn@latest add https://www.aniui.dev/r/button.json. No AniUI CLI required.", url: "/docs/shadcn-registry" },
+  twitter: { title: "Shadcn-compatible registry", description: "Install any AniUI component with the shadcn CLI: npx shadcn@latest add https://www.aniui.dev/r/button.json. No AniUI CLI required." },
 };
 
 import Link from "next/link";
@@ -15,7 +15,7 @@ import { CodeBlock } from "@/components/code-block-server";
 const registriesConfig = `{
   "$schema": "https://ui.shadcn.com/schema.json",
   "registries": {
-    "@aniui": "https://aniui.dev/r/{name}.json"
+    "@aniui": "https://www.aniui.dev/r/{name}.json"
   }
 }`;
 
@@ -25,11 +25,11 @@ npx shadcn@latest add @aniui/card      # auto-pulls @aniui/text + utils
 npx shadcn@latest add @aniui/login     # a block — lands in components/blocks/`;
 
 const rnrAdd = `# React Native Reusables CLI — install by full URL
-npx @react-native-reusables/cli@latest add https://aniui.dev/r/button.json
-npx @react-native-reusables/cli@latest add https://aniui.dev/r/card.json`;
+npx @react-native-reusables/cli@latest add https://www.aniui.dev/r/button.json
+npx @react-native-reusables/cli@latest add https://www.aniui.dev/r/card.json`;
 
 const rawUrl = `# any shadcn-compatible CLI can install by raw URL
-npx shadcn@latest add https://aniui.dev/r/button.json`;
+npx shadcn@latest add https://www.aniui.dev/r/button.json`;
 
 const freshInit = `# fresh / bare project — set up native config + tokens once
 npx @aniui/cli init
@@ -53,7 +53,7 @@ const componentsJson = `{
     "utils": "@/lib/utils"
   },
   "registries": {
-    "@aniui": "https://aniui.dev/r/{name}.json"
+    "@aniui": "https://www.aniui.dev/r/{name}.json"
   }
 }`;
 
@@ -64,7 +64,7 @@ export default function ShadcnRegistryPage() {
         <h1 className="text-3xl font-bold tracking-tight text-foreground">shadcn / RNR Registry</h1>
         <p className="mt-2 text-lg text-muted-foreground">
           The full AniUI catalog is published as a shadcn-compatible registry at{" "}
-          <code className="rounded bg-secondary px-1.5 py-0.5 text-xs font-mono">https://aniui.dev/r</code>. Install any
+          <code className="rounded bg-secondary px-1.5 py-0.5 text-xs font-mono">https://www.aniui.dev/r</code>. Install any
           component with the <strong className="text-foreground">shadcn CLI</strong> or the{" "}
           <strong className="text-foreground">React Native Reusables (RNR) CLI</strong> — everything stays hosted under
           AniUI, so you always get the source straight from us.
